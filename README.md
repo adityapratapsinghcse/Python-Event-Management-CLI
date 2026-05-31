@@ -145,15 +145,15 @@ This project helped in understanding:
 
 # Author
 
-## Gaureesh Keshari
+## Aditya Pratap Singh
 
 B.Tech CSE Student | Python Developer | AI & Tech Enthusiast
 
 GitHub:
-https://github.com/YOUR_USERNAME
+https://github.com/adityapratapsinghcse/
 
 LinkedIn:
-ADD_YOUR_LINKEDIN_LINK
+https://www.linkedin.com/in/aditya-pratap-singh-aa5369282/
 
 ---
 
